@@ -3,7 +3,7 @@
 
 package:
   name: r-rneos
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2ac777bb4cd2e93d35c02063932b8997ef50497d1484c1f188c44da6dab6f277
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
